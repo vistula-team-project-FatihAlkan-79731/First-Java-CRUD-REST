@@ -16,7 +16,8 @@ import org.springframework.context.annotation.Configuration;
 
 import static org.assertj.core.api.BDDAssertions.then;
 
-@SpringBootTest(classes = MainViewTests.Config.class)
+@SpringBootTest(classes = MainViewTests.Config.class,
+		properties = "spring.datasource.url=jdbc:h2:mem:mainviewtests")
 public class MainViewTests {
 
 	@Autowired BookRepository repository;
