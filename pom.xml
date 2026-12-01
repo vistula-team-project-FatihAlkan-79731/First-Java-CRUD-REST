@@ -10,10 +10,10 @@
 		<relativePath/> <!-- lookup parent from repository -->
 	</parent>
 	<groupId>com.example</groupId>
-	<artifactId>first-java-crud</artifactId>
-	<version>0.0.1-SNAPSHOT</version>
-	<name>First-Java-CRUD</name>
-	<description>Book Catalog - a simple CRUD application built with Spring Boot and Vaadin</description>
+	<artifactId>first-java-crud-rest</artifactId>
+	<version>1.0.0</version>
+	<name>First-Java-CRUD-REST</name>
+	<description>Book Catalog - CRUD application with a Vaadin UI and a REST API (Spring Boot)</description>
 
 	<properties>
 		<java.version>21</java.version>
@@ -32,6 +32,14 @@
 		<dependency>
 			<groupId>org.springframework.boot</groupId>
 			<artifactId>spring-boot-starter-data-jpa</artifactId>
+		</dependency>
+		<dependency>
+			<groupId>org.springframework.boot</groupId>
+			<artifactId>spring-boot-starter-webmvc</artifactId>
+		</dependency>
+		<dependency>
+			<groupId>org.springframework.boot</groupId>
+			<artifactId>spring-boot-starter-validation</artifactId>
 		</dependency>
 
 		<dependency>
